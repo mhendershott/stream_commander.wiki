@@ -32,6 +32,31 @@ Change to the web directory and clone the repository
 
 You should now have a stream_commander directory in your web structure.
 
+### Configure Database and User
+
+#### Import SQL File for DB Structure
+From your stream_commander directory you can import the SQL files directly to create the DB structure.
+**WARNING:** This step will DROP (aka DELETE) any database that exists with the name `player`  BE SURE this won't overwrite any existing DB of the same name before continuing
+    sudo mysql -u root < CreateDB.sql
+
+#### Create DB User
+**Note:** You should edit the createUSER.sql file to set unique and strong DB credentials.
+    sudo mysql -u root < createUSER.sql
+
+
+### Setup Configuration file
+
+    cp config.php.example config.php
+
+Edit the configuration file  to update the Web Server Configuration section with your new password and username for the DB
+
+    // Web Server Configuration
+    $dbuser = "dbuser"; // provide your database username
+    $dbpass = "mypassword"; //provide you database password
+    $dbname = "player"; //provide your database name
+    $dbhost = "localhost";
+
+Ignore the rest of the file related to ServiceNow configuration, if that still exists when you read this :)
 
 ## OBS Setup
 
