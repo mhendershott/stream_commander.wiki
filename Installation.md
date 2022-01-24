@@ -68,7 +68,7 @@ Each scene that would like to play audio or video assets, must have a browser so
    
 
 #### Source Settings
-__URL__ = https://<yourWEbhost>/stream_commander/q.php?streamID=<uniqueID>   
+__URL__ = https://\<yourWEbhost\>/stream_commander/q.php?streamID=\<uniqueID\>   
 __Width & Height__ = <Your scene dimensions>   
 __Shutdown Source When not Active__ = True (checked)   
 __Refresh browser when source becomes active__ = True (Checked)   
@@ -80,7 +80,7 @@ Using the same source on multiple scenes may cause undesired behaviour.
 
 
 #### Browser Source Settings
-__URL__ = https://<yourWEbhost>/OBS_Switcher.php?streamID=<uniqueID>   
+__URL__ = https://\<yourWEbhost\>/OBS_Switcher.php?streamID=\<uniqueID\>   
 __Shutdown Source When not Active__ = True (checked)   
 __Refresh browser when source becomes active__ = True (Checked)   
 __Page Permissions__ = Advanced access to OBS   
