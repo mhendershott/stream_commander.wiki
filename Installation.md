@@ -36,7 +36,9 @@ You should now have a stream_commander directory in your web structure.
 
 #### Import SQL File for DB Structure
 From your stream_commander directory you can import the SQL files directly to create the DB structure.
+
 **WARNING:** This step will DROP (aka DELETE) any database that exists with the name `player`  BE SURE this won't overwrite any existing DB of the same name before continuing
+
     sudo mysql -u root < CreateDB.sql
 
 #### Create DB User
